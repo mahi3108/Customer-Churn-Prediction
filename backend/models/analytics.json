@@ -1,0 +1,248 @@
+{
+  "overview": {
+    "total_customers": 7043,
+    "churned": 1869,
+    "stayed": 5174,
+    "churn_rate": 26.5
+  },
+  "churn_by_gender": {
+    "Female": {
+      "Yes": 939,
+      "No": 2549
+    },
+    "Male": {
+      "Yes": 930,
+      "No": 2625
+    }
+  },
+  "churn_by_contract": {
+    "Month-to-month": {
+      "Yes": 1655,
+      "No": 2220
+    },
+    "One year": {
+      "Yes": 166,
+      "No": 1307
+    },
+    "Two year": {
+      "Yes": 48,
+      "No": 1647
+    }
+  },
+  "churn_by_payment": {
+    "Bank transfer (automatic)": {
+      "Yes": 258,
+      "No": 1286
+    },
+    "Credit card (automatic)": {
+      "Yes": 232,
+      "No": 1290
+    },
+    "Electronic check": {
+      "Yes": 1071,
+      "No": 1294
+    },
+    "Mailed check": {
+      "Yes": 308,
+      "No": 1304
+    }
+  },
+  "churn_by_internet": {
+    "DSL": {
+      "Yes": 459,
+      "No": 1962
+    },
+    "Fiber optic": {
+      "Yes": 1297,
+      "No": 1799
+    },
+    "No": {
+      "Yes": 113,
+      "No": 1413
+    }
+  },
+  "churn_by_tenure": {
+    "0-12": {
+      "Yes": 1037,
+      "No": 1138
+    },
+    "13-24": {
+      "Yes": 294,
+      "No": 730
+    },
+    "25-48": {
+      "Yes": 325,
+      "No": 1269
+    },
+    "49-60": {
+      "Yes": 120,
+      "No": 712
+    },
+    "61-72": {
+      "Yes": 93,
+      "No": 1314
+    }
+  },
+  "churn_by_charges": {
+    "$0-30": {
+      "Yes": 162,
+      "No": 1491
+    },
+    "$30-50": {
+      "Yes": 199,
+      "No": 447
+    },
+    "$50-70": {
+      "Yes": 241,
+      "No": 920
+    },
+    "$70-90": {
+      "Yes": 697,
+      "No": 1147
+    },
+    "$90-120": {
+      "Yes": 570,
+      "No": 1169
+    }
+  },
+  "churn_by_senior": {
+    "Non-Senior": {
+      "Yes": 1393,
+      "No": 4508
+    },
+    "Senior": {
+      "Yes": 476,
+      "No": 666
+    }
+  },
+  "service_analytics": {
+    "PhoneService": {
+      "No": {
+        "Yes": 170,
+        "No": 512
+      },
+      "Yes": {
+        "Yes": 1699,
+        "No": 4662
+      }
+    },
+    "MultipleLines": {
+      "No": {
+        "Yes": 849,
+        "No": 2541
+      },
+      "No phone service": {
+        "Yes": 170,
+        "No": 512
+      },
+      "Yes": {
+        "Yes": 850,
+        "No": 2121
+      }
+    },
+    "InternetService": {
+      "DSL": {
+        "Yes": 459,
+        "No": 1962
+      },
+      "Fiber optic": {
+        "Yes": 1297,
+        "No": 1799
+      },
+      "No": {
+        "Yes": 113,
+        "No": 1413
+      }
+    },
+    "OnlineSecurity": {
+      "No": {
+        "Yes": 1461,
+        "No": 2037
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 295,
+        "No": 1724
+      }
+    },
+    "OnlineBackup": {
+      "No": {
+        "Yes": 1233,
+        "No": 1855
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 523,
+        "No": 1906
+      }
+    },
+    "DeviceProtection": {
+      "No": {
+        "Yes": 1211,
+        "No": 1884
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 545,
+        "No": 1877
+      }
+    },
+    "TechSupport": {
+      "No": {
+        "Yes": 1446,
+        "No": 2027
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 310,
+        "No": 1734
+      }
+    },
+    "StreamingTV": {
+      "No": {
+        "Yes": 942,
+        "No": 1868
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 814,
+        "No": 1893
+      }
+    },
+    "StreamingMovies": {
+      "No": {
+        "Yes": 938,
+        "No": 1847
+      },
+      "No internet service": {
+        "Yes": 113,
+        "No": 1413
+      },
+      "Yes": {
+        "Yes": 818,
+        "No": 1914
+      }
+    }
+  },
+  "risk_analysis": {
+    "high_risk_count": 0,
+    "medium_risk_count": 0,
+    "low_risk_count": 0,
+    "top_risk_customers": []
+  }
+}
